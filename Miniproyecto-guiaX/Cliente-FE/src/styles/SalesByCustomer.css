@@ -1,0 +1,178 @@
+/* --- CONTENEDOR PRINCIPAL --- */
+.sales-by-customer-container {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+  
+/* --- ENCABEZADO --- */
+.sales-by-customer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+  
+.sales-by-customer-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #2c3e50;
+    letter-spacing: -0.5px;
+}
+  
+/* --- BOTONES --- */
+.sales-by-customer-buttons {
+    display: flex;
+    gap: 12px;
+}
+  
+/* Estilos base para todos los botones */
+button {
+    transition: all 0.3s ease;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+  
+/* Botones de Acción Primaria (Agrupados) */
+.btn-customers, 
+.btn-sales-simple, 
+.btn-sales-detailed {
+    padding: 10px 24px;
+    background-color: #646cff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 4px 6px rgba(100, 108, 255, 0.2);
+}
+  
+.btn-customers:hover, 
+.btn-sales-simple:hover, 
+.btn-sales-detailed:hover {
+    background-color: #535bf2;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 8px rgba(100, 108, 255, 0.3);
+}
+  
+/* Botón Logout (Estilo Danger/Outline) */
+.btn-logout {
+    padding: 10px 24px;
+    background-color: white;
+    color: #ef4444;
+    border: 1px solid #fee2e2;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+  
+.btn-logout:hover {
+    background-color: #fef2f2;
+    border-color: #ef4444;
+}
+  
+/* --- ESTADOS DE CARGA Y ERROR --- */
+.loading-container,
+.error-container {
+    padding: 40px;
+    margin-top: 20px;
+    background-color: #fefefe;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+    color: #64748b;
+}
+  
+.error-container h2 {
+    color: #ef4444;
+    margin-bottom: 10px;
+}
+  
+/* --- TABLA MODERNA --- */
+.sales-by-customer-table {
+    width: 100%;
+    border-collapse: separate; /* Necesario para bordes redondeados */
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px #e2e8f0, 0 5px 15px rgba(0,0,0,0.05);
+    margin-top: 10px;
+}
+  
+.sales-by-customer-table thead tr {
+    background-color: #f8fafc;
+    text-align: left;
+}
+  
+.sales-by-customer-table th {
+    padding: 16px;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e2e8f0;
+}
+  
+.sales-by-customer-table td {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-size: 0.95rem;
+}
+  
+/* Efecto Hover en filas */
+.sales-by-customer-table tbody tr {
+    transition: background-color 0.2s;
+}
+  
+.sales-by-customer-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+  
+.sales-by-customer-table tbody tr:last-child td {
+    border-bottom: none;
+}
+  
+/* --- CELDAS DE DINERO --- */
+.amount-cell {
+    font-weight: 700;
+    color: #10b981; /* Verde dinero */
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+}
+  
+/* --- TOTALES FINALES --- */
+.grand-total-container {
+    margin-top: 30px;
+    padding: 20px 30px;
+    background: linear-gradient(to right, #f8fafc, #ffffff);
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: flex-end; /* Todo a la derecha */
+    align-items: center;
+    gap: 40px;
+}
+  
+.grand-total-container p {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+}
+  
+.total-count {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+  
+.total-amount {
+    text-align: right;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #646cff; /* Color primario para destacar */
+}

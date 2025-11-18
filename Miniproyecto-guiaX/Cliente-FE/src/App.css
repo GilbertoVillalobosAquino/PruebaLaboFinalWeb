@@ -1,0 +1,80 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  /* Animación de entrada suave */
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* --- LOGOS --- */
+.logo {
+  height: 8em; /* Un poco más grandes */
+  padding: 1.5em;
+  will-change: filter;
+  /* Agregamos transform para un efecto de "pop" al pasar el mouse */
+  transition: filter 300ms, transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+  transform: scale(1.1); /* Efecto zoom */
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* --- TARJETAS (Contenedores) --- */
+/* Hacemos que la tarjeta parezca flotar y tenga bordes suaves */
+.card {
+  padding: 2.5em;
+  margin: 2rem auto;
+  border-radius: 16px; /* Bordes más redondeados */
+  background-color: var(--card-bg, #f9f9f9); /* Usa la variable del otro CSS o un gris claro */
+  border: 1px solid transparent;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Sombra suave */
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Al pasar el mouse por la tarjeta, se ilumina sutilmente */
+.card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-color, #646cff);
+}
+
+/* --- TEXTOS --- */
+.read-the-docs {
+  margin-top: 2rem;
+  color: #888;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* --- ANIMACIONES --- */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Animación para que el contenido aparezca suavemente al cargar */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}

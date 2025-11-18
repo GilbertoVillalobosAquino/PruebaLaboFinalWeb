@@ -1,0 +1,156 @@
+/* --- CONTENEDOR PRINCIPAL --- */
+.customer-list-container {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+  
+/* --- ENCABEZADO --- */
+.customer-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0; /* Línea sutil separadora */
+}
+  
+.customer-list-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #2c3e50;
+    letter-spacing: -0.5px;
+}
+  
+/* --- BOTONES --- */
+.customer-list-buttons {
+    display: flex;
+    gap: 12px;
+}
+  
+/* Estilo base para botones */
+button {
+    transition: all 0.3s ease;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+  
+/* Botones de Acción Principal (Azules/Violetas) */
+.btn-sales, 
+.btn-sales-detailed {
+    padding: 10px 24px;
+    background-color: #646cff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 4px 6px rgba(100, 108, 255, 0.2);
+}
+  
+.btn-sales:hover, 
+.btn-sales-detailed:hover {
+    background-color: #535bf2;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 8px rgba(100, 108, 255, 0.3);
+}
+  
+/* Botón Logout (Estilo Danger/Outline) */
+.btn-logout {
+    padding: 10px 24px;
+    background-color: white;
+    color: #ef4444;
+    border: 1px solid #fee2e2;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+  
+.btn-logout:hover {
+    background-color: #fef2f2;
+    border-color: #ef4444;
+}
+  
+/* --- LOADING / ERROR --- */
+.loading-container,
+.error-container {
+    padding: 40px;
+    margin-top: 20px;
+    background-color: #fefefe;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+    color: #64748b;
+}
+  
+.error-container h2 {
+    color: #ef4444;
+    margin-bottom: 10px;
+}
+  
+/* --- TABLA DE CLIENTES --- */
+.customer-table {
+    width: 100%;
+    border-collapse: separate; /* Necesario para los bordes redondeados */
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px #e2e8f0, 0 5px 15px rgba(0,0,0,0.05);
+    margin-top: 10px;
+}
+  
+.customer-table thead tr {
+    background-color: #f8fafc;
+    text-align: left;
+}
+  
+.customer-table th {
+    padding: 16px;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e2e8f0;
+}
+  
+.customer-table td {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-size: 0.95rem;
+}
+  
+/* Efecto Hover en las filas */
+.customer-table tbody tr {
+    transition: background-color 0.2s;
+}
+  
+.customer-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+  
+/* Remover borde del último elemento */
+.customer-table tbody tr:last-child td {
+    border-bottom: none;
+}
+  
+/* --- RESUMEN FINAL (Pie de tabla) --- */
+.customer-summary {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: right; /* Alineado a la derecha como los totales */
+    color: #64748b;
+    font-size: 0.95rem;
+    background-color: #fafafa;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+}
+  
+.customer-summary strong {
+    color: #2c3e50;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-left: 5px;
+}

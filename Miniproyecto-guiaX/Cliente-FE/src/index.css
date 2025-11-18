@@ -1,0 +1,126 @@
+:root {
+  /* Paleta de colores moderna */
+  --primary-color: #646cff;
+  --primary-hover: #535bf2;
+  --bg-color: #ffffff;
+  --text-color: #213547;
+  --card-bg: #f9f9f9;
+  --border-color: #e0e0e0;
+  
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: var(--text-color);
+  background-color: var(--bg-color);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Modo Oscuro Automático */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #242424;
+    --text-color: rgba(255, 255, 255, 0.87);
+    --card-bg: #1a1a1a;
+    --border-color: #444;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  /* IMPORTANTE: Cambié esto para que el contenido empiece arriba, no al centro */
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  padding-top: 2rem;
+}
+
+h1, h2 {
+  line-height: 1.1;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Estilos para Botones --- */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: border-color 0.25s, transform 0.1s;
+}
+
+button:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* --- Estilos para Inputs (Formulario de Ventas y Búsqueda) --- */
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  margin-right: 10px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* --- ESTILOS PARA LA TABLA DE CLIENTES (Ejercicio 2) --- */
+.customer-list-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden; /* Para que las esquinas redondas funcionen */
+}
+
+.customers-table th,
+.customers-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.customers-table th {
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.customers-table tr:nth-child(even) {
+  background-color: rgba(128, 128, 128, 0.05); /* Cebra sutil */
+}
+
+.customers-table tr:hover {
+  background-color: rgba(100, 108, 255, 0.1); /* Efecto hover en filas */
+}

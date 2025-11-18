@@ -1,0 +1,203 @@
+/* --- CONTENEDOR PRINCIPAL --- */
+.sales-list-container {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    font-family: 'Inter', sans-serif; /* Asegúrate de tener una fuente linda */
+}
+  
+/* --- ENCABEZADO --- */
+.sales-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0; /* Línea sutil */
+}
+  
+.sales-list-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #2c3e50;
+    letter-spacing: -0.5px;
+}
+  
+/* --- BOTONES (Modernos con degradado sutil) --- */
+.sales-list-buttons {
+    display: flex;
+    gap: 12px;
+}
+  
+button {
+    transition: all 0.3s ease; /* Animación suave */
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+  
+.btn-customers, .btn-sales-simple {
+    padding: 10px 24px;
+    background-color: #646cff; /* Tu color primario */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 4px 6px rgba(100, 108, 255, 0.2);
+}
+  
+.btn-customers:hover, .btn-sales-simple:hover {
+    background-color: #535bf2;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 8px rgba(100, 108, 255, 0.3);
+}
+  
+.btn-logout {
+    padding: 10px 24px;
+    background-color: white;
+    color: #ef4444; /* Rojo suave */
+    border: 1px solid #fee2e2;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+  
+.btn-logout:hover {
+    background-color: #fef2f2;
+    border-color: #ef4444;
+}
+  
+/* --- FILTROS (Estilo Flotante) --- */
+.filter-container {
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    /* Sombra en lugar de borde */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); 
+    display: flex;
+    align-items: center;
+    border: 1px solid #f1f1f1;
+}
+  
+.filter-container label {
+    margin-right: 15px;
+    font-weight: 500;
+    color: #64748b;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+  
+.filter-select {
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    font-size: 14px;
+    min-width: 300px;
+    background-color: #f8fafc;
+    outline: none;
+    transition: border-color 0.2s;
+}
+  
+.filter-select:focus {
+    border-color: #646cff;
+    background-color: white;
+}
+  
+/* --- TABLA (Minimalista) --- */
+.sales-table {
+    width: 100%;
+    border-collapse: separate; /* Permite bordes redondeados */
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px #e2e8f0, 0 5px 15px rgba(0,0,0,0.05);
+}
+  
+.sales-table thead tr {
+    background-color: #f8fafc;
+    text-align: left;
+}
+  
+.sales-table th {
+    padding: 16px;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e2e8f0;
+}
+  
+.sales-table td {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-size: 0.95rem;
+}
+  
+/* Efecto Hover en las filas */
+.sales-table tbody tr {
+    transition: background-color 0.2s;
+}
+.sales-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+  
+/* Remover el último borde */
+.sales-table tbody tr:last-child td {
+    border-bottom: none;
+}
+  
+/* --- CELDAS DE DINERO --- */
+.amount-cell {
+    font-weight: 700;
+    color: #10b981; /* Verde esmeralda para dinero */
+    font-family: 'Courier New', monospace; /* Fuente monoespaciada para números */
+}
+  
+/* --- TOTALES (Tarjeta destacada) --- */
+.total-container {
+    margin-top: 30px;
+    padding: 20px 30px;
+    background: linear-gradient(to right, #f8fafc, #ffffff);
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: flex-end; /* Alinear a la derecha */
+    align-items: center;
+    gap: 40px;
+}
+  
+.total-container p {
+    margin: 0;
+    font-size: 15px;
+    color: #64748b;
+}
+  
+.total-count, .total-amount {
+    font-size: 1.2rem;
+    color: #1e293b;
+    font-weight: 700;
+}
+  
+.total-amount {
+    color: #646cff; /* Destacar el total en el color primario */
+    font-size: 1.5rem;
+}
+  
+/* --- LOADING / ERROR --- */
+.loading-container, .error-container {
+    padding: 40px;
+    margin-top: 20px;
+    background-color: #fefefe;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+    color: #64748b;
+}
+  
+.error-container h2 {
+    color: #ef4444;
+    margin-bottom: 10px;
+}
